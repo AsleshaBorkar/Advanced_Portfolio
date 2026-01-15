@@ -3,7 +3,6 @@ import React, { useState, useEffect, useCallback } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { ArrowRightCircle } from 'react-bootstrap-icons';
 import headerImg from '../assets/img/Aslesha-Cutout.png';
-import Blackhole from "../assets/img/Network-with-Earth.mp4"; // Import the video file
 
 function Banner() {
   const [loopNum, setLoopNum] = useState(0);
@@ -47,7 +46,7 @@ function Banner() {
     <section className='banner' id='home'>
     
       <video className='video-bg' autoPlay loop muted>
-        <source src={Blackhole} type="video/mp4" />
+        <source src="https://res.cloudinary.com/dxs2abkug/video/upload/v1768498335/Network-with-Earth_orq69w.mp4" type="video/mp4" />
         {/* Optionally add other video formats */}
         {/* <source src={BlackholeWebm} type="video/webm" />
         <source src={BlackholeOgg} type="video/ogg" /> */}
