@@ -15,9 +15,11 @@ const ChatBot = () => {
     };
 
     const botpressScripts = [
-      'https://cdn.botpress.cloud/webchat/v2.2/inject.js',
-      'https://files.bpcontent.cloud/2024/10/04/13/20241004132940-Q67PKQ0T.js'
+      'https://cdn.botpress.cloud/webchat/v3.5/inject.js',
+      'https://files.bpcontent.cloud/2026/01/15/15/20260115154214-5VWY1933.js'
     ];
+
+        
 
     const loadBotpress = async () => {
       try {

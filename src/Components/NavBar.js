@@ -3,10 +3,10 @@ import Nav from 'react-bootstrap/Nav';
 import Navbar from 'react-bootstrap/Navbar';
 import { useState, useEffect } from 'react';
 import React from 'react';
-import logo from '../assets/img/LOGO.png';
 import navIcon1 from '../assets/img/nav-icon1.svg';
 import navIcon2 from '../assets/img/github-mark-white.svg';
 import navIcon3 from '../assets/img/nav-icon3.svg';
+import navIcon4 from '../assets/img/nav-icon4.svg';
 import 'bootstrap/dist/css/bootstrap.min.css';
 
 function NavBar() {
@@ -44,13 +44,6 @@ function NavBar() {
         <>
             <Navbar className={scrolled ? "scrolled" : ""}>
                 <Container className='nav-container'>
-                    <Navbar.Brand 
-                        className='logoContainer' 
-                        onClick={() => scrollToSection('home')}
-                        style={{ cursor: 'pointer' }}
-                    >
-                        <img src={logo} alt="logo" className='toplogo' />
-                    </Navbar.Brand>
                     
                     <Nav className="me-auto">
                         <Nav.Link
@@ -93,19 +86,22 @@ function NavBar() {
                     
                     <span className="navbar-text d-none d-lg-flex">
                         <div className="social-icon">
-                            <a href="https://www.linkedin.com/in/sumanshu-borkar-b83a5b26b/">
+                            <a href="https://www.linkedin.com/in/aslesha-borkar-9929b7234/">
                                 <img src={navIcon1} alt="LinkedIn" />
                             </a>
-                            <a href="https://github.com/SumanshuBorkar">
+                            <a href="https://github.com/AsleshaBorkar">
                                 <img src={navIcon2} alt="GitHub" />
                             </a>
-                            <a href="https://www.instagram.com/">
+                            <a href="https://www.instagram.com/aslesha_borkar/">
                                 <img src={navIcon3} alt="Instagram" />
+                            </a>
+                            <a href="https://medium.com/@asleshaborkar">
+                                <img src={navIcon4} alt="Medium" />
                             </a>
                         </div>
                         <button 
                             className="vvd"
-                            onClick={() => scrollToSection('contacts')}
+                            onClick={() => scrollToSection('connect')}
                         >
                             <span>Let's connect</span>
                         </button>

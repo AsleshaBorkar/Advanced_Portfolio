@@ -10,7 +10,7 @@ import img5 from "./../assets/img/PDFProcessor.jpg";
 function Project() {
   // Projects data
   const projects = [
-    { title: 'Resume', description: 'Full stack engineer', imgUrl: img1, redirect: 'https://drive.google.com/file/d/1r2X3jM9XmeVwR3y2QW0MDfYxIL9cw7qE/view?usp=drive_link' },
+    { title: 'Resume', description: 'Dev Ops engineer', imgUrl: img1, redirect: 'https://drive.google.com/file/d/1akX7TWC-OgNn9JUyaxOzGEAnWW8GzMYg/view?usp=sharing' },
     { title: 'Car Rental App', description: 'M.E.R.N Project', imgUrl: img2, redirect: 'https://car-rental-project.vercel.app/' },
     { title: 'Flub', description: 'Social Media App', imgUrl: img3, redirect: 'https://flub-fontend.vercel.app/' },
     { title: 'Vegi Store', description: 'E-Commerce', imgUrl: img4, redirect: 'https://vegi-store.onrender.com/' },
@@ -28,7 +28,7 @@ function Project() {
       <section className="project" id='project'>
         <Container>
           <Row>
-            <Col>
+            <Col className='projects-Main'>
               <h1>Projects & Docs</h1>
               <p>These are some projects I have worked on!</p>
               <Tab.Container defaultActiveKey='page-1'>

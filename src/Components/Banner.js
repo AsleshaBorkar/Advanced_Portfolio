@@ -2,16 +2,13 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import { ArrowRightCircle } from 'react-bootstrap-icons';
-import headerImg from '../assets/img/Astro.png';
-import Blackhole from "../assets/img/4k_NEON.mp4"; // Import the video file
-// Optionally import other video formats
-// import BlackholeWebm from "../assets/img/4k_NEON.webm";
-// import BlackholeOgg from "../assets/img/4k_NEON.ogg";
+import headerImg from '../assets/img/Aslesha-Cutout.png';
+import Blackhole from "../assets/img/Network-with-Earth.mp4"; // Import the video file
 
 function Banner() {
   const [loopNum, setLoopNum] = useState(0);
   const [isDeleting, setIsDeleting] = useState(false);
-  const toRotate = ["Web Developer", "Web Designer", "Full Stack Developer"];
+  const toRotate = ["DevOps Engineer", "Cloud Engineer", "System administrator"];
   const [text, setText] = useState('');
   const period = 2000;
   const [delta, setDelta] = useState(300 - Math.random() * 100);
@@ -48,7 +45,7 @@ function Banner() {
 
   return (
     <section className='banner' id='home'>
-      {/* Video background */}
+    
       <video className='video-bg' autoPlay loop muted>
         <source src={Blackhole} type="video/mp4" />
         {/* Optionally add other video formats */}
@@ -64,12 +61,10 @@ function Banner() {
             <Col xs={12} md={6} xl={7}>
               <span className='tagline'>Welcome to my Portfolio</span>
               <h1>
-                Hi, I'm Sumanshu <br />
+                Hi, I'm Aslesha <br />
                 <span className='wrap'>{text}</span>
               </h1>
-              <p>
-                Welcome to my portfolio! Explore my diverse range of projects and see how I bring ideas to life through innovative web development. Feel free to browse my work and get in touch with me for any collaborations or inquiries.
-              </p>
+              <p>"I am an automation-focused engineer proficient in managing containerized workloads using tools like Docker and Kubernetes. I build robust CI/CD pipelines and provision scalable infrastructure to support rapid, reliable software evolution."</p>
               <button onClick={() => console.log('connected')}>
                 Let's Connect <ArrowRightCircle size={25} />
               </button>

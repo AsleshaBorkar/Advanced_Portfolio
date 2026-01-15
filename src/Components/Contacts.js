@@ -15,7 +15,7 @@ function Contacts() {
             </Col>
           <Col md={6}>
               <h2>Get In Touch</h2>
-              <form  action="https://formspree.io/f/xnqyylvz" method="post"
+              <form  action="https://formspree.io/f/xnjjnvzb" method="post"
                     className='input-forms' >
                   <Row>
                       <Col sm={6} className='px-1'>

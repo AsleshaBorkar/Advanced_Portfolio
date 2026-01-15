@@ -2,18 +2,20 @@ import React from 'react';
 import { Container, Row, Col } from 'react-bootstrap';
 import Carousel from "react-multi-carousel";
 import "react-multi-carousel/lib/styles.css";
-import image1 from './../assets/img/reactjs-icon.svg';
-import image2 from './../assets/img/nodejs-icon.svg';
-import image3 from './../assets/img/mongodb-icon.svg';
-import image4 from './../assets/img/expressjs-icon.svg';
-import image5 from './../assets/img/css-icon.svg';
-import image6 from './../assets/img/HTML.svg';
-import image7 from './../assets/img/getbootstrap-icon.svg';
-import image8 from './../assets/img/angular-icon.svg';
-import image9 from './../assets/img/typescript.svg';
-import figma from './../assets/img/figma-icon.svg';
+
 import pyhton from '../assets/img/python-5.svg';
-import next from './../assets/img/next-js.svg';
+import jenkins from '../assets/img/jenkinsIcon.svg';
+import Kubernetes from '../assets/img/KubernetesIcon.svg';
+import Ancible from "../assets/img/AnsibleIcon.svg";
+import github from '../assets/img/GithubIcon.svg';
+import AWSIcon from "../assets/img/AWSicon.svg";
+import GitIcon from "../assets/img/GitIcon.svg";
+import LinuxIcon from "../assets/img/LinuxIcon.svg";
+import Docker from "../assets/img/DockerIcon.svg";
+import StckOverflow from "../assets/img/StackOverflow.svg";
+import Nginx from "../assets/img/NginxIcon.svg";
+import Apache from "../assets/img/ApacheIcon.svg";
+import DynamoDB from "../assets/img/DynamoDBIcon.svg";
 
 function Skills() {
     const responsive = {
@@ -47,7 +49,7 @@ function Skills() {
                         <div className="skill-bx">
                             <h2>Skills</h2>
                             <p>
-                                I am a passionate web developer eager to learn new tech. I am well versed in M.E.R.N. stack.
+                               Take a look at my skills .
                             </p>
                             <br />
                             <Carousel
@@ -65,53 +67,59 @@ function Skills() {
                                 draggable={false} // Disable dragging
                                 swipeable={false} // Disable swiping
                             >
-                                <div className="item">
-                                    <img src={image1} alt="React Logo" />
-                                    <h5>React</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image2} alt="Node.js Logo" />
-                                    <h5>Node.js</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image3} alt="MongoDB Logo" />
-                                    <h5>MongoDB</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image4} alt="Express.js Logo" />
-                                    <h5>Express.js</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image5} alt="CSS Icon" />
-                                    <h5>CSS</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image6} alt="HTML Icon" />
-                                    <h5>HTML</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image7} alt="Bootstrap Logo" />
-                                    <h5>Bootstrap</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image8} alt="Angular Logo" />
-                                    <h5>Angular</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={image9} alt="TypeScript Logo" />
-                                    <h5>TypeScript</h5>
-                                </div>
-                                <div className="item">
-                                    <img src={figma} alt="Figma Logo" />
-                                    <h5>Figma</h5>
-                                </div>
+                                
+                                
                                 <div className="item">
                                     <img src={pyhton} alt="Python Logo" />
                                     <h5>Python</h5>
                                 </div>
                                 <div className="item">
-                                    <img src={next} alt="Next.js Logo" />
-                                    <h5>Next.js</h5>
+                                    <img src={jenkins} alt="Next.js Logo" />
+                                    <h5>Jenkins</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={Kubernetes} alt="Next.js Logo" />
+                                    <h5>Kubernetes</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={Ancible} alt="Next.js Logo" />
+                                    <h5>Ansible</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={github} alt="Next.js Logo" />
+                                    <h5>Github</h5>
+                                </div>
+                                <div className="item">
+                                <img src={GitIcon} alt="Next.js Logo" />
+                                    <h5>Git</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={AWSIcon} alt="Next.js Logo" />
+                                    <h5>AWS</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={LinuxIcon} alt="Next.js Logo" />
+                                    <h5>Linux</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={Docker} alt="Next.js Logo" />
+                                    <h5>Docker</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={StckOverflow} alt="Next.js Logo" />
+                                    <h5>Stack Overflow</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={Apache} alt="Next.js Logo" />
+                                    <h5>Apache</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={Nginx} alt="Next.js Logo" />
+                                    <h5>Nginx</h5>
+                                </div>
+                                <div className="item">
+                                    <img src={DynamoDB} alt="Next.js Logo" />
+                                    <h5>DynamoDB</h5>
                                 </div>
                             </Carousel>
                         </div>
